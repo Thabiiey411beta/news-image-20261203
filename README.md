@@ -4,7 +4,7 @@
 [![Rank in news-image-20261203](https://make.fun/badge/news-image-20261203/Thabiiey411beta/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203)
 [![Reward for news-image-20261203](https://make.fun/badge/news-image-20261203/Thabiiey411beta/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203)
 
-One image summing up the world's news of Thursday 3 December 2026: 45 verified stories across 7 regions, every one dated and sourced. The three lead stories are the Russian strikes that killed 25 in Kyiv and damaged the German embassy, Warren Buffett dying aged 96, and Kim Jong Un meeting Xi Jinping in Beijing on his first state visit. The numbers panel carries the day's real market closes: Bitcoin $59,650, gold $3,692, S&P 500 7,404, Nasdaq 24,696, Nikkei 225 60,633.
+One image summing up the world's news of Thursday 3 December 2026: 45 verified stories across 7 regions, every one dated and sourced. The three lead stories are the Russian strikes that killed 25 across Ukraine and damaged the German embassy, Warren Buffett dying aged 96, and Kim Jong Un meeting Xi Jinping in Beijing on his first state visit. The numbers panel carries the day's real market closes: Bitcoin $59,650, gold $3,692, S&P 500 7,404, Nasdaq 24,696, Nikkei 225 60,633.
 
 ## Run
 
